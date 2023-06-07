@@ -14,7 +14,7 @@ This Script is based on turtles, and to use the script please follow the below s
 
 For example:
 
-`metal_2_pad_route(ly.layer(LayerInfo(105, 0)), 20, [_**0**_, 100, _**90**_, 150, _**0**_, 50, _**90**_, 100, _**0**_, 60], [0.0, 0.0], [21.0, 25.0], 'test_trace')`
+`metal_2_pad_route(ly.layer(LayerInfo(105, 0)), 20, [0, 100, 90, 150, 0, 50, 90, 100, 0, 60], [0.0, 0.0], [21.0, 25.0], 'test_trace')`
 
 ![image](https://github.com/SadraRK/Metal_Routing/assets/91319411/e7ad6bf0-56e2-4d07-8833-a375efd2928a)
 
