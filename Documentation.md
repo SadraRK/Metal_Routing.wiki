@@ -4,7 +4,7 @@ This is written for KLayout Software, and in order to work, one should run it us
 An additional feature for scripted layout design...
 
 This Script is based on turtles, and to use the script please follow the below steps.
-1) Specify the specific metal layer
+1) Specify the metal layer
 2) Specify the width of metal traces
 3) Define the direction matrix. The first element in the direction matrix is always the angle (to specify the movement direction for turtles). Second value is the length in the specified direction.
 4) Specify the source-coords as an initial coordinate to draw the metal trace
